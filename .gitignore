@@ -1,0 +1,34 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Build and temporary files
+build/
+dist/
+tmp/
+*.tmp
+*.log
+
+# Python cache, if scripts are added later
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arduino temporary files
+*.hex
+*.elf
+*.bin
+
+# Large CAD generated/backup files
+*.bak
+*.backup
+~$*.docx
+
+# Local secrets
+.env
+secrets.*
